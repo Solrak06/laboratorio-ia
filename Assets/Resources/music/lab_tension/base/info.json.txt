@@ -1,0 +1,44 @@
+{
+  "piece": "lab_tension",
+  "state": "base",
+  "intensity": 0.95,
+  "seed": 1,
+  "bpm": 104,
+  "bars": 8,
+  "beats_per_bar": 4,
+  "loop": true,
+  "loop_seconds": 18.461538,
+  "sample_rate": 48000,
+  "layers": [
+    "drone",
+    "pluck",
+    "bass",
+    "taiko",
+    "arp",
+    "lead",
+    "swell"
+  ],
+  "notes_per_layer": {
+    "drone": 4,
+    "pluck": 24,
+    "bass": 64,
+    "taiko": 112,
+    "arp": 128,
+    "lead": 38,
+    "swell": 6
+  },
+  "midi": "lab_tension_base.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "drone.ogg",
+    "pluck.ogg",
+    "bass.ogg",
+    "taiko.ogg",
+    "arp.ogg",
+    "lead.ogg",
+    "swell.ogg"
+  ],
+  "duration_seconds": 18.461542,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.009
+}

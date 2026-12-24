@@ -1,0 +1,27 @@
+# Unity
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+*.csproj
+*.sln
+*.user
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+
+# pruebas y restos de versiones anteriores
+*.log
+/jimmytest.txt
+/selftest*.txt
+/legacy/
+/pending-mlagents/
+/ParityCheck/
+/config/
+desktop.ini
+Thumbs.db

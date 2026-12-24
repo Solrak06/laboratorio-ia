@@ -1,0 +1,44 @@
+{
+  "piece": "lab_taller",
+  "state": "base",
+  "intensity": 0.9,
+  "seed": 1,
+  "bpm": 100,
+  "bars": 16,
+  "beats_per_bar": 4,
+  "loop": true,
+  "loop_seconds": 38.4,
+  "sample_rate": 48000,
+  "layers": [
+    "pad",
+    "pluck",
+    "bass",
+    "arp",
+    "drums",
+    "lead",
+    "swell"
+  ],
+  "notes_per_layer": {
+    "pad": 64,
+    "pluck": 48,
+    "bass": 128,
+    "arp": 256,
+    "drums": 370,
+    "lead": 76,
+    "swell": 12
+  },
+  "midi": "lab_taller_base.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "pad.ogg",
+    "pluck.ogg",
+    "bass.ogg",
+    "arp.ogg",
+    "drums.ogg",
+    "lead.ogg",
+    "swell.ogg"
+  ],
+  "duration_seconds": 38.4,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.276
+}

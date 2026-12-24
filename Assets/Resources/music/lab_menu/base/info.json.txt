@@ -1,0 +1,41 @@
+{
+  "piece": "lab_menu",
+  "state": "base",
+  "intensity": 0.85,
+  "seed": 1,
+  "bpm": 88,
+  "bars": 8,
+  "beats_per_bar": 4,
+  "loop": true,
+  "loop_seconds": 21.818182,
+  "sample_rate": 48000,
+  "layers": [
+    "pad",
+    "pluck",
+    "arp",
+    "bass",
+    "lead",
+    "drums"
+  ],
+  "notes_per_layer": {
+    "pad": 32,
+    "pluck": 24,
+    "arp": 128,
+    "bass": 64,
+    "lead": 50,
+    "drums": 185
+  },
+  "midi": "lab_menu_base.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "pad.ogg",
+    "pluck.ogg",
+    "arp.ogg",
+    "bass.ogg",
+    "lead.ogg",
+    "drums.ogg"
+  ],
+  "duration_seconds": 21.818188,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.142
+}

@@ -1,0 +1,13 @@
+* text=auto
+*.cs text
+*.meta text eol=lf
+*.unity text eol=lf
+*.mat text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.fbx binary
+*.png binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.webp binary

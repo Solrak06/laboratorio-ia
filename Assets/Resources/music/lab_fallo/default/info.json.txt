@@ -1,0 +1,32 @@
+{
+  "piece": "lab_fallo",
+  "state": "default",
+  "intensity": 0.4,
+  "seed": 1,
+  "bpm": 92,
+  "bars": 2,
+  "beats_per_bar": 4,
+  "loop": false,
+  "loop_seconds": 5.217391,
+  "sample_rate": 48000,
+  "layers": [
+    "pluck",
+    "lead",
+    "pad"
+  ],
+  "notes_per_layer": {
+    "pluck": 4,
+    "lead": 5,
+    "pad": 6
+  },
+  "midi": "lab_fallo_default.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "pluck.ogg",
+    "lead.ogg",
+    "pad.ogg"
+  ],
+  "duration_seconds": 6.717396,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.0
+}

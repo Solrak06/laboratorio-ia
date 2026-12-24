@@ -1,0 +1,44 @@
+{
+  "piece": "lab_arena",
+  "state": "base",
+  "intensity": 0.95,
+  "seed": 1,
+  "bpm": 128,
+  "bars": 8,
+  "beats_per_bar": 4,
+  "loop": true,
+  "loop_seconds": 15.0,
+  "sample_rate": 48000,
+  "layers": [
+    "bass",
+    "drums",
+    "pluck",
+    "arp",
+    "pad",
+    "lead",
+    "swell"
+  ],
+  "notes_per_layer": {
+    "bass": 64,
+    "drums": 185,
+    "pluck": 24,
+    "arp": 128,
+    "pad": 32,
+    "lead": 38,
+    "swell": 6
+  },
+  "midi": "lab_arena_base.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "bass.ogg",
+    "drums.ogg",
+    "pluck.ogg",
+    "arp.ogg",
+    "pad.ogg",
+    "lead.ogg",
+    "swell.ogg"
+  ],
+  "duration_seconds": 15.0,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.034
+}

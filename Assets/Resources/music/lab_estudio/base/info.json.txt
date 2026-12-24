@@ -1,0 +1,35 @@
+{
+  "piece": "lab_estudio",
+  "state": "base",
+  "intensity": 0.6,
+  "seed": 1,
+  "bpm": 82,
+  "bars": 8,
+  "beats_per_bar": 4,
+  "loop": true,
+  "loop_seconds": 23.414634,
+  "sample_rate": 48000,
+  "layers": [
+    "pad",
+    "bass",
+    "pluck",
+    "drums"
+  ],
+  "notes_per_layer": {
+    "pad": 32,
+    "bass": 64,
+    "pluck": 16,
+    "drums": 105
+  },
+  "midi": "lab_estudio_base.mid",
+  "mix": "mix.ogg",
+  "stem_files": [
+    "pad.ogg",
+    "bass.ogg",
+    "pluck.ogg",
+    "drums.ogg"
+  ],
+  "duration_seconds": 23.414625,
+  "peak_dbfs": -1.0,
+  "loop_seam_ratio": 0.034
+}
